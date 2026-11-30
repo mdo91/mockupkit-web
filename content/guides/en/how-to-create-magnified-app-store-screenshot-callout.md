@@ -18,7 +18,7 @@ sources:
     url: https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications
 ---
 
-To create a magnified callout for an App Store screenshot, crop the detail from the same iPhone capture you place in the mockup. Import the crop as an image overlay in Mockup Kit and enlarge it beside the phone. Leave the original detail visible on the phone so readers can tell where the callout comes from.
+To create a magnified callout for an App Store screenshot, crop the detail from the same iPhone capture you place in the mockup. Import the crop as an image layer in Mockup Kit and enlarge it beside the phone. Leave the original detail visible on the phone so readers can tell where the callout comes from.
 
 ## Crop a detail you can find on the full screen
 
@@ -28,16 +28,18 @@ Imagine a transit app whose station details show “Oak Street” and a “Step-
 
 ## Place the crop beside the phone
 
-1. In **Store Mockup**, import the full capture and choose your screenshot canvas. Position the phone so the station row stays visible and there is space for the crop. The [Mac screenshot guide](/blog/how-to-make-app-store-screenshots-on-mac/) covers canvas and device setup.
-2. Open **Overlay**, choose **Add Images…**, and import the crop. Select its thumbnail and drag it beside the phone. Adjust **Scale** to make the label readable. Use **Horizontal** or **Vertical** to fine-tune its position.
-3. Keep the callout close to the original row if the layout allows. Leave the station name and nearby controls visible inside the phone. For help moving an overlay or diagnosing clipping, see the [screenshot overlay guide](/blog/how-to-add-overlays-to-app-store-screenshots/).
+These steps use the iPhone screenshot editor in Mockup Kit 2.7.0.
 
-![Mockup Kit screenshot composition with a phone, warm gradient and image overlays](/Assets/asset-2.png)
+1. In **Store Mockup**, open **App Store Preview Size**. Set **iPhone Size** for your target display and click **Choose Screenshot…** to import the full capture. Move the phone to leave room beside it while keeping the station row visible. The [Mac screenshot guide](/blog/how-to-make-app-store-screenshots-on-mac/) covers canvas and device setup.
+2. In **Layers**, choose **Add** → **Image…** and import the crop. Select the new image layer. Under **Selected Layer**, set **Content** to **Fit** so the whole crop stays visible.
+3. Drag the crop beside the phone. Adjust **Width %** and **Height %** in **Selected Layer** until the label is readable, and use **X %** and **Y %** to fine-tune its position. Keep the callout near the original row while leaving the controls on the phone visible.
+
+![The Oak Street station card is visible on the phone and enlarged beside it, with Step-free entrance readable in both.](/Assets/images/magnified-app-store-screenshot-callout.png)
 
 ## Check that the callout and screen read together
 
 View the board at a small browsing size. Read “Step-free entrance” in the callout, then find “Oak Street” on the phone. If the label is hard to read, trim unused space around the crop before increasing its scale. If the callout obscures the station row, move it. If the station name is still hard to locate, choose an app view where it is more prominent and make a new capture and crop.
 
-Run screenshot preflight and resolve any overlay issues it reports. Export the selected board as an opaque PNG or JPEG and reopen it at full size to inspect the enlarged detail for blur and clipping. Confirm that the canvas dimensions fit the target display. [Apple screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
+In **Export**, click **Export for App Store** for the selected board. If preflight reports a blocking issue, resolve it and export again. Save as PNG or JPEG, then reopen the export at full size to check the enlarged detail for blur and clipping. Confirm that the canvas dimensions fit the target display. [Apple screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
 
 Keep the full capture, the separate crop and the final export outside Mockup Kit. The app keeps projects for the current session.

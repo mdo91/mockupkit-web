@@ -11,6 +11,7 @@ status: "published"
 topics:
   - "headers-search-assets"
 related:
+  - "how-to-design-app-store-search-results-assets"
   - "choose-universal-or-separate-app-store-creative-assets"
   - "how-to-create-app-store-product-page-header"
 sources:
@@ -25,6 +26,8 @@ Create a Search Results asset around one recognizable visual that adds something
 Search Results artwork is optional and separate from required screenshots. Apple describes creative placements for eligible apps on iOS and iPadOS 27 and later. For the decision between a dedicated search image and one file for both placements, see the [Universal artwork guide](/blog/choose-universal-or-separate-app-store-creative-assets/). [Apple's asset guidance](https://developer.apple.com/app-store/asset-best-practices/)
 
 ## Set up the search scene
+
+If you are still choosing the visual concept, use the [Search Results design guide](/blog/how-to-design-app-store-search-results-assets/) to compare compositions and review readability before building the scene.
 
 1. Open Headers & Search Results and select Search Results. Start with an editable template or build a scene with your own artwork. Use a background that reaches the edges of the canvas.
 2. Choose one subject that shows what the app does. Move and resize the subject inside the art-safe guide. Leave space around the details someone needs to recognize it.

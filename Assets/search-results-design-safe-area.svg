@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960" role="img" aria-labelledby="title desc">
+  <title id="title">Keep the meaning inside the Search Results safe area</title>
+  <desc id="desc">A 3:2 canvas scaled from 3840 by 2560 pixels. Its dashed safe area contains a fictional meal card and Monday marker. Background decoration extends outside. The safe rectangle is 2168 by 1030 pixels starting at 836, 765 on the original canvas.</desc>
+  <defs>
+    <clipPath id="canvas"><rect x="120" y="150" width="960" height="640" rx="12"/></clipPath>
+  </defs>
+  <rect width="1200" height="960" fill="#fff"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#132b27">
+    <text x="60" y="70" font-size="42" font-weight="750">Keep the meaning inside the guide</text>
+    <text x="60" y="112" font-size="24" fill="#475b57">Search Results composition study · illustrative artwork</text>
+    <g clip-path="url(#canvas)">
+      <rect x="120" y="150" width="960" height="640" fill="#e0f2ec"/>
+      <circle cx="158" cy="234" r="135" fill="#afd5c7"/>
+      <circle cx="1080" cy="760" r="180" fill="#afd5c7"/>
+      <path d="M130 680 Q220 610 285 675 T410 680 M890 250 Q960 190 1060 250" fill="none" stroke="#7bb19d" stroke-width="12"/>
+      <rect x="329" y="341.25" width="542" height="257.5" fill="#fff" fill-opacity=".44"/>
+      <rect x="430" y="370" width="340" height="200" rx="24" fill="#fff" stroke="#244d40" stroke-width="3"/>
+      <circle cx="552" cy="470" r="77" fill="#f0f4f0" stroke="#c5d6cb" stroke-width="3"/>
+      <circle cx="552" cy="470" r="60" fill="#efc36b"/>
+      <ellipse cx="530" cy="453" rx="17" ry="29" transform="rotate(-30 530 453)" fill="#397248"/>
+      <ellipse cx="573" cy="480" rx="17" ry="28" transform="rotate(35 573 480)" fill="#397248"/>
+      <circle cx="569" cy="440" r="16" fill="#c4513c"/>
+      <circle cx="533" cy="488" r="16" fill="#c4513c"/>
+      <rect x="662" y="408" width="80" height="100" rx="13" fill="#e0f2ec" stroke="#244d40" stroke-width="3"/>
+      <path d="M663 441 H741" stroke="#244d40" stroke-width="3"/>
+      <text x="702" y="432" font-size="19" font-weight="750" text-anchor="middle">MON</text>
+      <path d="M684 474 L697 486 L721 460" fill="none" stroke="#244d40" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="329" y="341.25" width="542" height="257.5" fill="none" stroke="#244d40" stroke-width="4" stroke-dasharray="12 9"/>
+      <path d="M600 605 V680" stroke="#244d40" stroke-width="3"/>
+      <text x="600" y="720" font-size="27" font-weight="650" text-anchor="middle">Meal + planning cue stay together</text>
+      <text x="600" y="758" font-size="23" text-anchor="middle">Background can extend outside the safe area</text>
+    </g>
+    <rect x="120" y="150" width="960" height="640" rx="12" fill="none" stroke="#244d40" stroke-width="3"/>
+    <text x="120" y="847" font-size="25" font-weight="700">Full canvas: 3840 × 2560 px</text>
+    <text x="120" y="887" font-size="23">Dashed safe area: 2168 × 1030 px at x: 836, y: 765</text>
+    <text x="120" y="925" font-size="21" fill="#475b57">Based on Apple's Search Results image specifications · not an upload file</text>
+  </g>
+</svg>
